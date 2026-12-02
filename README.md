@@ -1,0 +1,1 @@
+# Endpoint-Guided-Trajectory-Regularization-for-Autoregressive-Language-Model-Distillation
