@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+accelerate
+deepspeed
+huggingface-hub
+modelscope
+tqdm
+numpy
+rouge-score
+bert-score
