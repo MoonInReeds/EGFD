@@ -97,7 +97,7 @@ and history. The logits token predicts the velocity in all `D` buckets.
 Use `--vf_arch mlp` for the original FiLM residual MLP (width 2048 by default).
 Override the width and depth with `--H` and `--B_blocks`. For the Transformer,
 `--H` must be divisible by `--n_heads`. Student training reads the architecture
-from the VF checkpoint. Earlier checkpoints load as MLPs.
+from the VF checkpoint. 
 
 Expected checkpoint:
 
